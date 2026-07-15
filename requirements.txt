@@ -1,0 +1,4 @@
+# Support Bot 2 (support_bot_2.py) dependencies
+discord.py>=2.3.2
+aiohttp>=3.9.0
+uvloop>=0.19.0; sys_platform == "linux"
